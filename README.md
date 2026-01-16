@@ -8,7 +8,7 @@ O sistema monitora em tempo real a temperatura e a pressão do líquido de arref
 ## 🛠️ Tecnologias Utilizadas
 * **Microcontrolador:** Arduino Uno (Atmega328P)
 * **Linguagem:** C / C++ (Arduino IDE)
-* **Sensores:** Sensor de temperatura NTC, Sensor de Pressão Analógico e um potenciômetro.
+* **Sensores:** Sensor de temperatura NTC, Sensor de Pressão Analógico e um potenciômetro de 1K para realiza a simulação do líquido de arrefecimento.
 * **Interface:** Display Oled 0.96" I2C para exibição de dados.
 
 ## 📐 Metodologia
