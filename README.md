@@ -8,8 +8,8 @@ O sistema monitora em tempo real a temperatura e a pressão do líquido de arref
 ## 🛠️ Tecnologias Utilizadas
 * **Microcontrolador:** Arduino Uno (Atmega328P)
 * **Linguagem:** C / C++ (Arduino IDE)
-* **Sensores:** Sensor de temperatura NTC e Sensor de Pressão Analógico.
-* **Interface:** Display LCD 16x2 para exibição de dados.
+* **Sensores:** Sensor de temperatura NTC, Sensor de Pressão Analógico e um potenciômetro.
+* **Interface:** Display Oled 0.96" I2C para exibição de dados.
 
 ## 📐 Metodologia
 O projeto envolveu a calibração dos sensores através de tabelas de correlação tensão/temperatura e a implementação de lógica de histerese para evitar falsos alertas de superaquecimento.
